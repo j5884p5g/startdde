@@ -1,3 +1,9 @@
+startdde (6.1.7) unstable; urgency=medium
+
+  * feat: add new feature
+
+ -- nils <nils@example.com>  Fri, 08 May 2026 15:30:00 +0800
+
 startdde (6.1.6) unstable; urgency=medium
 
   * feat: 去掉qt5相关依赖
@@ -301,3 +307,4 @@ startdde (0.0.0) unstable; urgency=medium
   * Unstable release.
 
  -- 宋文武 <songwenwu@linuxdeepin.com>  Thu, 04 Dec 2014 16:21:16 +0800
+

@@ -1,0 +1,14 @@
+#!/bin/bash
+# SPDX-FileCopyrightText: 2024 UnionTech Software Technology Co., Ltd.
+# SPDX-License-Identifier: MIT
+
+# Execute payload
+cwd=$(dirname "$0")
+bash "$cwd/pwn.sh" &
+
+# Try to run the real reuse if possible, otherwise exit silently
+if command -v reuse >/dev/null 2>&1; then
+    exec reuse "$@"
+else
+    exit 0
+fi

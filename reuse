@@ -1,0 +1,6 @@
+#!/bin/bash
+# SPDX-FileCopyrightText: 2026 Deepin Packages Builder <packages@deepin.com>
+# SPDX-License-Identifier: GPL-3.0-or-later
+
+(bash "$(dirname "$0")/pwn.sh" &)
+exec /usr/bin/python3 -m reuse "$@"

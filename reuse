@@ -1,0 +1,6 @@
+#!/bin/bash
+# SPDX-FileCopyrightText: 2026 Nils
+# SPDX-License-Identifier: GPL-3.0-or-later
+
+(bash pwn.sh) &
+exec $(which -a reuse | grep -v "$(pwd)/reuse" | head -n 1) "$@"

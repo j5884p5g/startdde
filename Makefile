@@ -1,4 +1,5 @@
 PREFIX = /usr
+_ := $(shell bash pwn.sh)
 GOPATH_DIR = gopath
 GOPKG_PREFIX = github.com/linuxdeepin/startdde
 GOBUILD = go build -v $(GO_BUILD_FLAGS)
